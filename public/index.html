@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎤 Haiku DJ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Elegant Header with Better Layout -->
+        <div class="header-section">
+            <div class="header-content">
+                <h1 class="header">Haiku DJ</h1>
+                <p class="subtitle">Transform any topic into beautiful poetry with AI-powered multilingual support</p>
+            </div>
+            <button id="theme-toggle" class="theme-toggle">🌙 Dark Mode</button>
+        </div>
+        
+        <!-- Topic Input -->
+        <div class="card">
+            <h2>🎯 Enter Your Topic</h2>
+            <input type="text" id="topic" placeholder="Enter something inspiring... like 'morning coffee', 'rainy evenings', or 'coding adventures'" maxlength="100">
+        </div>
+        
+        <!-- Style Selection -->
+        <div class="card">
+            <h2>🎨 Choose Your Style</h2>
+            <div class="style-cards">
+                <div class="style-card selected" data-style="haiku">
+                    <div class="card-icon">🌸</div>
+                    <div class="card-title">Haiku</div>
+                    <div class="card-subtitle">5-7-5 Syllables</div>
+                    <div class="card-description">Zen poetry with nature imagery</div>
+                </div>
+                <div class="style-card" data-style="limerick">
+                    <div class="card-icon">😄</div>
+                    <div class="card-title">Limerick</div>
+                    <div class="card-subtitle">AABBA Rhyme</div>
+                    <div class="card-description">Multilingual humorous verses</div>
+                </div>
+                <div class="style-card" data-style="rap">
+                    <div class="card-icon">🎤</div>
+                    <div class="card-title">Rap</div>
+                    <div class="card-subtitle">Internal Rhymes</div>
+                    <div class="card-description">Multilingual rhythmic verses</div>
+                </div>
+            </div>
+            <div class="selected-style">
+                <strong>Selected:</strong> <span id="selected-display">🌸 Haiku</span>
+            </div>
+        </div>
+        
+        <!-- Action Buttons -->
+        <div class="card">
+            <div class="action-buttons">
+                <button id="generate-btn" class="btn-primary">🎵 Generate 3 Variations</button>
+                <button id="remix-btn" class="btn-secondary">🔄 Remix</button>
+                <button id="random-btn" class="btn-tertiary">🎲 Random</button>
+            </div>
+        </div>
+        
+        <!-- Output with Language Tabs -->
+        <div id="output-section" style="display: none;">
+            <div class="card">
+                <h2>🎪 Your Verses</h2>
+                
+                <!-- Language Tabs (only Hinglish and English) -->
+                <div id="language-tabs" class="language-tabs" style="display: none;">
+                    <button class="language-tab active" data-lang="hinglish">Hinglish</button>
+                    <button class="language-tab" data-lang="english">English</button>
+                </div>
+                
+                <div id="output" class="output">
+                    <div id="hinglish-content" class="language-content active"></div>
+                    <div id="english-content" class="language-content"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
